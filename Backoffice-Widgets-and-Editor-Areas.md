@@ -1,0 +1,1 @@
+Backoffice Widgets and Editor Areas
